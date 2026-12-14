@@ -2,21 +2,19 @@
   <img height="180" src="https://media.tenor.com/9SDB_gbIBpsAAAAM/type-keyboard.gif" alt="Coding Cat" />
 </div>
 
-# 💫 About Me
+## About Me
 
-Hi there! I'm **Aliana**, a **Computer Science undergraduate** (currently in my 6th semester) who loves bridging the gap between cutting-edge front-end development, intuitive UI/UX design, and scientific innovation. 
+I'm Aliana, a Computer Science student currently in my 7th semester, with a previous academic background in Biological Sciences. I'm passionate about front-end development, UI/UX design, and creating thoughtful digital experiences.
 
-With a strong analytical background and a keen eye for usability, responsiveness, and accessibility, I focus on transforming complex data and academic research into seamless, high-performance web applications.
+Between code and questions: “I think, therefore I am.” But if thinking means existing, where does the existence of an artificial intelligence begin? How does it exist? I don't know if AIs think, but I work with them and prefer to start with respect.
 
----
+### A little more about me
 
-### 📊 Quick Overview
-
-- 📍 **Location:** Brazil  
-- 💻 **Core Focus:** Front-end Engineering & UI/UX Product Design  
-- 🔎 **Interests:** Scientific Research, Academic Literature, & Tech Innovation  
-- 🌱 **Academic Background:** Former Biological Sciences student turned Tech Enthusiast  
-- 💬 **Languages:** Portuguese (Native), English (Intermediate), Spanish & Italian (Learning)  
+- **Based in:** Brazil
+- **Focus:** Front-end Engineering & UI/UX Product Design
+- **Interests:** Scientific research, academic literature & technological innovation
+- **Background:** Previously studied Biological Sciences
+- **Languages:** Portuguese (native), English (intermediate), Spanish and Italian (currently learning)
 
 
 ## 🌐 Socials:
